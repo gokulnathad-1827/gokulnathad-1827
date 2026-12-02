@@ -226,6 +226,11 @@ me = Gokulnath()
       <p>
         <code>React.js</code> <code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>MySQL</code> <code>MongoDB</code> <code>Docker</code>
       </p>
+      <div align="center">
+        <a href="https://github.com/gokulnathad-1827/edupath-ai">
+          <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-00C853?style=for-the-badge&logo=github&logoColor=white" alt="View EduPathAI Source Code on GitHub"/>
+        </a>
+      </div>
     </td>
     <td width="50%" valign="top">
       <div align="center">
