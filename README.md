@@ -6,7 +6,7 @@
 <div align="center">
 
 <a href="https://github.com/gokulnathad-1827">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B13,50:087A45,100:00C853&height=210&section=header&text=GOKULNATH%20D.&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60" width="100%" alt="Gokulnath D — AI &amp; Data Science | Full-Stack Developer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B13,50:087A45,100:00C853&height=210&section=header&text=GOKULNATH%20D&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60" width="100%" alt="Gokulnath D — AI &amp; Data Science | Full-Stack Developer"/>
 </a>
 
 <p>
