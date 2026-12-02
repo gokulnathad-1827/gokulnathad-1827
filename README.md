@@ -103,99 +103,53 @@ me = Gokulnath()
 
 ## ⚡ Technical Skills
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="26%">Category</th>
-      <th align="left" width="74%">Technologies &amp; Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>01 · Programming Languages</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" alt="Programming Languages: Java, Python, JavaScript"/>
-        <br/>
-        <code>Java</code> <code>Python</code> <code>JavaScript</code>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>02 · Frontend</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" alt="Frontend: HTML, CSS, React, Vite, Tailwind CSS"/>
-        <br/>
-        <code>HTML</code> <code>CSS</code> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>03 · Backend</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=java,spring,nodejs,fastapi&theme=dark" alt="Backend: Java, Spring Boot, Node.js, FastAPI"/>
-        <br/>
-        <code>Java</code> <code>Spring Boot</code> <code>Node.js</code> <code>FastAPI</code>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>04 · Database</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Database: MySQL, MongoDB"/>
-        <br/>
-        <code>MySQL</code> <code>MongoDB</code>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>05 · AI &amp; Machine Learning</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="AI and Machine Learning: Scikit-learn"/>
-        <br/>
-        <img src="https://img.shields.io/badge/Scikit--learn-087A45?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-        <img src="https://img.shields.io/badge/Ollama-061B13?style=flat-square&logo=ollama&logoColor=00C853" alt="Ollama"/>
-        <br/>
-        <code>Scikit-learn</code> <code>Ollama</code>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>06 · Developer Tools</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,maven&theme=dark" alt="Developer Tools: Git, GitHub, Docker, Postman, VS Code, Maven"/>
-        <br/>
-        <img src="https://img.shields.io/badge/n8n-087A45?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
-        <img src="https://img.shields.io/badge/Capacitor-061B13?style=flat-square&logo=capacitor&logoColor=00C853" alt="Capacitor"/>
-        <br/>
-        <code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Postman</code> <code>VS Code</code> <code>Maven</code> <code>n8n</code> <code>Capacitor</code>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<div align="center">
+
+<h3><code>01</code> Programming Languages</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" alt="Programming Languages: Java, Python, JavaScript"/>
+</p>
+
+<h3><code>02</code> Frontend</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" alt="Frontend: HTML, CSS, React, Vite, Tailwind CSS"/>
+</p>
+
+<h3><code>03</code> Backend</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,fastapi&theme=dark" alt="Backend: Java, Spring Boot, Node.js, FastAPI"/>
+</p>
+
+<h3><code>04</code> Database</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Database: MySQL, MongoDB"/>
+</p>
+
+<h3><code>05</code> AI &amp; Machine Learning</h3>
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-087A45?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Ollama-061B13?style=for-the-badge&logo=ollama&logoColor=00C853" alt="Ollama"/>
+</p>
+
+<h3><code>06</code> Developer Tools</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,maven&theme=dark" alt="Developer Tools: Git, GitHub, Docker, Postman, VS Code, Maven"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/n8n-087A45?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Capacitor-061B13?style=for-the-badge&logo=capacitor&logoColor=00C853" alt="Capacitor"/>
+</p>
+
+</div>
 
 <details>
   <summary><strong>🧭 Stack Breakdown by Domain (click to expand)</strong></summary>
-  <table>
-    <thead>
-      <tr>
-        <th align="left">Domain</th>
-        <th align="left">Primary Stack</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Full-Stack Web</strong></td>
-        <td><code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Java</code> · <code>Spring Boot</code> · <code>Node.js</code> · <code>FastAPI</code></td>
-      </tr>
-      <tr>
-        <td><strong>AI &amp; Machine Learning</strong></td>
-        <td><code>Python</code> · <code>Scikit-learn</code> · <code>Ollama</code> · <code>FastAPI</code></td>
-      </tr>
-      <tr>
-        <td><strong>Data &amp; Mobile</strong></td>
-        <td><code>MySQL</code> · <code>MongoDB</code> · <code>Capacitor</code></td>
-      </tr>
-      <tr>
-        <td><strong>DevOps &amp; Automation</strong></td>
-        <td><code>Git</code> · <code>GitHub</code> · <code>Docker</code> · <code>Maven</code> · <code>Postman</code> · <code>n8n</code> · <code>VS Code</code></td>
-      </tr>
-    </tbody>
-  </table>
+  <ul>
+    <li><strong>Full-Stack Web:</strong> <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Java</code> · <code>Spring Boot</code> · <code>Node.js</code> · <code>FastAPI</code></li>
+    <li><strong>AI &amp; Machine Learning:</strong> <code>Python</code> · <code>Scikit-learn</code> · <code>Ollama</code> · <code>FastAPI</code></li>
+    <li><strong>Data &amp; Mobile:</strong> <code>MySQL</code> · <code>MongoDB</code> · <code>Capacitor</code></li>
+    <li><strong>DevOps &amp; Automation:</strong> <code>Git</code> · <code>GitHub</code> · <code>Docker</code> · <code>Maven</code> · <code>Postman</code> · <code>n8n</code> · <code>VS Code</code></li>
+  </ul>
 </details>
 
 ---
