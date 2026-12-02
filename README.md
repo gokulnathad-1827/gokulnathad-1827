@@ -1,30 +1,46 @@
 <!-- ================================================= -->
-<!-- GOKULNATH D. | GITHUB PROFILE README -->
-<!-- Emerald Green Developer Portfolio -->
+<!-- GOKULNATH D. | GITHUB PROFILE README              -->
+<!-- Emerald Green Developer Portfolio                 -->
 <!-- ================================================= -->
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B13,50:087A45,100:00C853&height=220&section=header&text=GOKULNATH%20D.&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60" width="100%" alt="Gokulnath Developer Banner"/>
-<br/>
-<img src="https://img.shields.io/badge/GD-ENGINEERING%20MINDSET-00C853?style=for-the-badge&labelColor=061B13" alt="GD Engineering Mindset"/>
-<br/><br/>
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+profile!;Building+AI-powered+applications;Developing+full-stack+solutions;Learning.+Building.+Automating.;Code.+Build.+Automate.+Impact." alt="Typing animation"/>
+
+<a href="https://github.com/gokulnathad-1827">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B13,50:087A45,100:00C853&height=220&section=header&text=GOKULNATH%20D.&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60" width="100%" alt="Gokulnath D. — AI &amp; Data Science | Full-Stack Developer"/>
 </a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/GD-ENGINEERING%20MINDSET-00C853?style=for-the-badge&labelColor=061B13" alt="GD Engineering Mindset"/>
+
 <br/><br/>
+
+<a href="https://github.com/gokulnathad-1827">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+profile!;Building+AI-powered+applications.;Developing+full-stack+solutions.;Learning.+Building.+Automating.;Code.+Build.+Automate.+Impact." alt="Welcome to my GitHub profile! Building AI-powered applications. Developing full-stack solutions. Learning. Building. Automating. Code. Build. Automate. Impact."/>
+</a>
+
+<br/><br/>
+
 <a href="https://www.linkedin.com/in/gokulnathad1827/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — gokulnathad1827"/>
 </a>
 <a href="https://gokulnathad.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-Explore-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio — gokulnathad.vercel.app"/>
 </a>
 <a href="mailto:gokulnath.ad.1827@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Contact-087A45?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — gokulnath.ad.1827@gmail.com"/>
 </a>
+
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=gokulnathad-1827&label=PROFILE%20VISITORS&color=00C853&style=for-the-badge" alt="Profile visitors"/>
+
+<img src="https://komarev.com/ghpvc/?username=gokulnathad-1827&label=PROFILE%20VISITORS&color=00C853&style=for-the-badge" alt="GitHub Profile Visitors Counter"/>
+
 </div>
+
 ---
-🟢 About Me
+
+## 🟢 About Me
+
 ```python
 class Gokulnath:
     def __init__(self):
@@ -35,21 +51,21 @@ class Gokulnath:
         self.roles = [
             "AI & Data Science Student",
             "Full-Stack Developer",
-            "IEEE Student Member"
+            "IEEE Student Member",
         ]
 
         self.languages = [
             "Java",
             "Python",
-            "JavaScript"
+            "JavaScript",
         ]
 
         self.interests = [
-            "Artificial Intelligence",
+            "AI",
             "Machine Learning",
             "Full-Stack Development",
             "Test Automation",
-            "Workflow Automation"
+            "Workflow Automation",
         ]
 
         self.motto = "Code. Build. Automate. Impact."
@@ -60,171 +76,267 @@ class Gokulnath:
 
 me = Gokulnath()
 ```
-🎓 Third-year B.Tech Artificial Intelligence and Data Science student.
-💻 Developing full-stack and AI-powered applications.
-🤖 Exploring Machine Learning, LLMs and automation.
-🧪 Interested in Quality Assurance and Test Automation.
-🏆 Treasurer – IEEE KCE Student Branch CIS Society.
-🔬 Interested in research, innovation and real-world problem solving.
+
+- 🎓 Third-year **B.Tech Artificial Intelligence and Data Science** student at **Karpagam College of Engineering**.
+- 💻 Developing full-stack and AI-powered applications.
+- 🤖 Exploring Machine Learning, LLMs, and intelligent automation.
+- 🧪 Interested in Quality Assurance and Test Automation.
+- 🏆 Treasurer – **IEEE KCE Student Branch CIS Society**.
+- 🔬 Interested in research, innovation, and real-world problem solving.
+
 ---
-⚡ Tech Arsenal
-<div align="center">
-`01` Programming Languages
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" alt="Programming languages"/>
-`02` Frontend Development
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" alt="Frontend technologies"/>
-`03` Backend & Database
-<img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi,mysql,mongodb&theme=dark" alt="Backend technologies"/>
-`04` AI / ML & Developer Tools
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode&theme=dark" alt="Developer tools"/>
-<br/>
-<img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/Ollama-LLM-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
-<img src="https://img.shields.io/badge/Maven-Build%20Tool-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"/>
-<img src="https://img.shields.io/badge/Capacitor-Mobile%20Apps-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"/>
-</div>
+
+## ⚡ Technical Skills
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="24%">Category</th>
+      <th align="left" width="76%">Technologies &amp; Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>01 · Programming</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" alt="Programming Languages: Java, Python, JavaScript"/>
+        <br/>
+        <code>Java</code> <code>Python</code> <code>JavaScript</code>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>02 · Frontend</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" alt="Frontend Technologies: HTML, CSS, React, Vite, Tailwind CSS"/>
+        <br/>
+        <code>HTML</code> <code>CSS</code> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>03 · Backend</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=java,spring,nodejs,fastapi&theme=dark" alt="Backend Technologies: Java, Spring Boot, Node.js, FastAPI"/>
+        <br/>
+        <code>Java</code> <code>Spring Boot</code> <code>Node.js</code> <code>FastAPI</code>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>04 · Database</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Database Technologies: MySQL, MongoDB"/>
+        <br/>
+        <code>MySQL</code> <code>MongoDB</code>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>05 · AI / ML</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="AI and ML: Scikit-learn"/>
+        <br/>
+        <img src="https://img.shields.io/badge/Scikit--learn-087A45?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+        <img src="https://img.shields.io/badge/Ollama-061B13?style=flat-square&logo=ollama&logoColor=00C853" alt="Ollama"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>06 · Developer Tools</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,maven&theme=dark" alt="Developer Tools: Git, GitHub, Docker, Postman, VS Code, Maven"/>
+        <br/>
+        <img src="https://img.shields.io/badge/n8n-087A45?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
+        <img src="https://img.shields.io/badge/Capacitor-061B13?style=flat-square&logo=capacitor&logoColor=00C853" alt="Capacitor"/>
+        <br/>
+        <code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Postman</code> <code>VS Code</code> <code>Maven</code> <code>n8n</code> <code>Capacitor</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 ---
-🚀 Featured Projects
+
+## 🚀 Featured Projects
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-🎓 EduPathAI
-AI-Powered Student Support Platform
-<img src="https://img.shields.io/badge/AI-Student%20Analytics-00C853?style=flat-square" alt="AI Student Analytics"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-087A45?style=flat-square" alt="Random Forest"/>
+        <h3>🎓 EduPathAI</h3>
+        <p><strong>AI-Powered Student Support Platform</strong></p>
+        <img src="https://img.shields.io/badge/AI-Student%20Analytics-00C853?style=flat-square" alt="AI Student Analytics"/>
+        <img src="https://img.shields.io/badge/ML-Random%20Forest-087A45?style=flat-square" alt="Machine Learning Random Forest"/>
       </div>
-
-An AI-powered platform that predicts student dropout risk using 16 academic and behavioural features.
-Key Features
-Student dropout risk prediction.
-Low / Medium / High risk classification.
-Random Forest prediction model.
-AI-generated explanations.
-Career and course recommendations.
-Technology Stack
-`React.js` `Java` `Spring Boot` `Python` `FastAPI` `Scikit-learn` `MySQL` `MongoDB` `Docker`
+      <p>Predicts student dropout risk using 16 academic and behavioural features.</p>
+      <p><strong>Key Features</strong></p>
+      <ul>
+        <li>Low, Medium and High risk classification.</li>
+        <li>Random Forest prediction model.</li>
+        <li>AI-generated explanations.</li>
+        <li>Career and course recommendations.</li>
+      </ul>
+      <p><strong>Technologies</strong></p>
+      <p>
+        <code>React.js</code> <code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>MySQL</code> <code>MongoDB</code> <code>Docker</code>
+      </p>
     </td>
     <td width="50%" valign="top">
       <div align="center">
-
-🏥 MediTrack
-Health Companion App
-<img src="https://img.shields.io/badge/Healthcare-Management-00C853?style=flat-square" alt="Healthcare Management"/>
-<img src="https://img.shields.io/badge/Platform-Android-087A45?style=flat-square" alt="Android"/>
+        <h3>🏥 MediTrack</h3>
+        <p><strong>Health Companion Application</strong></p>
+        <img src="https://img.shields.io/badge/Healthcare-Management-00C853?style=flat-square" alt="Healthcare Management"/>
+        <img src="https://img.shields.io/badge/Platform-Android-087A45?style=flat-square" alt="Android Platform"/>
       </div>
-
-A healthcare management application for tracking daily health records and managing personal medical information.
-Key Features
-User registration and login.
-Vital tracking.
-Medicine management.
-Symptom recording.
-Health report management.
-Android application support.
-Technology Stack
-`React.js` `Vite` `Tailwind CSS` `Java` `Spring Boot` `Spring Data JPA` `MySQL` `Capacitor`
-<div align="center">
-  <a href="https://github.com/gokulnathad-1827/meditrack-health-companion">
-    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-00C853?style=for-the-badge&logo=github&logoColor=white" alt="View MediTrack source code"/>
-  </a>
-</div>
+      <p>A healthcare companion application for managing personal medical records and daily health tracking.</p>
+      <p><strong>Key Features</strong></p>
+      <ul>
+        <li>User registration and login.</li>
+        <li>Vital tracking.</li>
+        <li>Medicine management.</li>
+        <li>Symptom recording.</li>
+        <li>Health report management.</li>
+        <li>Android application support.</li>
+      </ul>
+      <p><strong>Technologies</strong></p>
+      <p>
+        <code>React.js</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>MySQL</code> <code>Capacitor</code>
+      </p>
+      <div align="center">
+        <a href="https://github.com/gokulnathad-1827/meditrack-health-companion">
+          <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-00C853?style=for-the-badge&logo=github&logoColor=white" alt="View MediTrack Source Code on GitHub"/>
+        </a>
+      </div>
     </td>
-</tr>
+  </tr>
 </table>
+
 ---
-📊 GitHub Analytics
+
+## 📊 GitHub Analytics
+
 <div align="center">
+
 <a href="https://github.com/gokulnathad-1827">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=gokulnathad-1827&show_icons=true&theme=transparent&hide_border=true&title_color=00C853&icon_color=00C853&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+  <img height="185" src="https://github-stats-extended.vercel.app/api?username=gokulnathad-1827&show_icons=true&bg_color=0d1117&border_color=087A45&title_color=00C853&icon_color=00C853&text_color=FFFFFF&rank_icon=github" alt="Gokulnath D. GitHub Contribution Statistics"/>
 </a>
 <a href="https://github.com/gokulnathad-1827">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulnathad-1827&layout=compact&theme=transparent&hide_border=true&title_color=00C853&text_color=C9D1D9" alt="Top programming languages"/>
+  <img height="185" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gokulnathad-1827&layout=compact&bg_color=0d1117&border_color=087A45&title_color=00C853&text_color=FFFFFF" alt="Gokulnath D. Top Programming Languages"/>
 </a>
+
 <br/><br/>
-<img src="https://streak-stats.demolab.com?user=gokulnathad-1827&theme=transparent&hide_border=true&ring=00C853&fire=00C853&currStreakLabel=00C853&sideLabels=C9D1D9&dates=8B949E" width="85%" alt="GitHub contribution streak"/>
-</div>
----
-📈 Contribution Activity
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gokulnathad-1827&bg_color=0d1117&color=00C853&line=00C853&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%" alt="GitHub contribution activity"/>
-</div>
----
-🧠 Coding Performance
-<div align="center">
-LeetCode Statistics
-<a href="https://leetcode.com/u/Gokulnath1813/">
-  <img src="https://leetcard.jacoblin.cool/Gokulnath1813?theme=dark&font=Baloo+Bhai&ext=heatmap" width="90%" alt="LeetCode statistics"/>
+
+<a href="https://github.com/gokulnathad-1827">
+  <img width="85%" src="https://streak-stats.demolab.com?user=gokulnathad-1827&background=0d1117&border=087A45&stroke=087A45&ring=00C853&fire=00C853&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C853&sideLabels=FFFFFF&dates=8B949E" alt="Gokulnath D. GitHub Streak Statistics"/>
 </a>
+
 <br/><br/>
-Coding Platforms
+
+<a href="https://github.com/gokulnathad-1827">
+  <img width="100%" src="https://github-readme-activity-graph-sigma.vercel.app/graph?username=gokulnathad-1827&bg_color=0d1117&color=FFFFFF&line=00C853&point=FFFFFF&area=true&area_color=087A45&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Gokulnath D. GitHub Contribution Activity Graph"/>
+</a>
+
+</div>
+
+---
+
+## 🧠 Coding Performance
+
+<div align="center">
+
+<h3>LeetCode Statistics</h3>
+
 <a href="https://leetcode.com/u/Gokulnath1813/">
-  <img src="https://img.shields.io/badge/LeetCode-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img width="88%" src="https://leetcard.jacoblin.cool/Gokulnath1813?theme=dark&font=Baloo+Bhai&ext=heatmap" alt="Gokulnath1813 LeetCode Statistics Card"/>
+</a>
+
+<br/><br/>
+
+<h3>Coding Platforms</h3>
+
+<a href="https://leetcode.com/u/Gokulnath1813/">
+  <img src="https://img.shields.io/badge/LeetCode-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
 </a>
 <a href="https://www.hackerrank.com/profile/gokulnathad1827/">
-  <img src="https://img.shields.io/badge/HackerRank-Practice-2EC866?style=for-the-badge&logo=hackerrank" alt="HackerRank"/>
+  <img src="https://img.shields.io/badge/HackerRank-Practice-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Profile"/>
 </a>
 <a href="https://www.hackerearth.com/@gokulnath.ad.1827">
-  <img src="https://img.shields.io/badge/HackerEarth-Explore-323754?style=for-the-badge&logo=hackerearth" alt="HackerEarth"/>
+  <img src="https://img.shields.io/badge/HackerEarth-Explore-323754?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth Profile"/>
 </a>
 <a href="https://www.codechef.com/users/gokulnath_1827">
-  <img src="https://img.shields.io/badge/CodeChef-Compete-5B4638?style=for-the-badge&logo=codechef" alt="CodeChef"/>
+  <img src="https://img.shields.io/badge/CodeChef-Compete-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Profile"/>
 </a>
 <a href="https://www.kaggle.com/gokulnathad">
-  <img src="https://img.shields.io/badge/Kaggle-Data%20Science-20BEFF?style=for-the-badge&logo=kaggle" alt="Kaggle"/>
+  <img src="https://img.shields.io/badge/Kaggle-Data%20Science-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Profile"/>
 </a>
+
 </div>
+
 ---
-🏆 Achievements & Leadership
-Achievement	Details
-🏛️ IEEE Leadership	Treasurer – IEEE KCE Student Branch CIS Society
-🌍 Mapathon 2026	Geospatial Mapping Challenge – SustainAI, VIT Vellore
-📄 Research	Deep Learning-Driven Solar Power Forecasting for Smart Grid Optimization
-🎓 NPTEL	Introduction to IoT – Elite, 63%
-🤖 Workshop	AI with Machine Learning – Pragyan, NIT Trichy
-⚙️ Automation	Automate Everything with n8n – LetsUpgrade
+
+## 🏆 Achievements & Leadership
+
+| Achievement | Details |
+| :--- | :--- |
+| 🏛️ **IEEE Leadership** | Treasurer – IEEE KCE Student Branch CIS Society |
+| 🌍 **Mapathon 2026** | Geospatial Mapping Challenge – SustainAI, VIT Vellore |
+| 📄 **Research** | Deep Learning-Driven Solar Power Forecasting for Smart Grid Optimization |
+| 🎓 **NPTEL** | Introduction to IoT – Elite, 63% |
+| 🤖 **Workshop** | AI with Machine Learning – Pragyan, NIT Trichy |
+| ⚙️ **Automation** | Automate Everything with n8n – LetsUpgrade |
+
 ---
-🎯 Current Mission
+
+## 🎯 Current Mission
+
+| Focus Area | Status |
+| :--- | :---: |
+| 💻 Full-Stack Application Development | 🟢 Active |
+| 🤖 Artificial Intelligence &amp; Machine Learning | 🟢 Active |
+| ☕ Java &amp; Data Structures and Algorithms | 🔄 In Progress |
+| 🧪 QA &amp; Test Automation | 🔄 In Progress |
+| ⚙️ Workflow Automation | 🔄 In Progress |
+| 🌍 Open-Source Contributions | 🎯 Exploring |
+
+---
+
+## 🤝 Let's Connect
+
 <div align="center">
-Focus Area	Status
-Full-Stack Application Development	🟢
-Artificial Intelligence & Machine Learning	🟢
-Java & Data Structures and Algorithms	🔄
-QA & Test Automation	🔄
-Workflow Automation	🔄
-Open-Source Contributions	🎯
-</div>
----
-🤝 Let's Connect
-<div align="center">
-Have an idea, opportunity or interesting project? Let's collaborate!
-<a href="https://www.linkedin.com/in/gokulnathad1827/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
+
+<p><strong>Have an idea, opportunity, or interesting project? Let's collaborate!</strong></p>
+
 <a href="https://github.com/gokulnathad-1827">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-061B13?style=for-the-badge&logo=github&logoColor=00C853" alt="GitHub — gokulnathad-1827"/>
+</a>
+<a href="https://www.linkedin.com/in/gokulnathad1827/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — gokulnathad1827"/>
+</a>
+<a href="https://gokulnathad.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-087A45?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio — gokulnathad.vercel.app"/>
+</a>
+<a href="mailto:gokulnath.ad.1827@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — gokulnath.ad.1827@gmail.com"/>
 </a>
 <a href="https://www.instagram.com/nath__g__1827/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram" alt="Instagram"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram — nath__g__1827"/>
 </a>
 <a href="https://x.com/GokulnathAD">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x" alt="X"/>
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X — GokulnathAD"/>
 </a>
 <a href="https://wa.me/917639499348">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp" alt="WhatsApp"/>
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
 </a>
 <a href="https://www.facebook.com/profile.php?id=100091428470236">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook" alt="Facebook"/>
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
 </a>
+
 <br/><br/>
-<a href="https://gokulnathad.vercel.app/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"/>
-</a>
-<br/><br/>
-⭐ Thanks for visiting my profile!
-GOKULNATH D.
-<sub>Code. Build. Automate. Impact.</sub>
+
+<h3>⭐ Thanks for visiting my profile!</h3>
+
+<p><strong>GOKULNATH D.</strong></p>
+
+<p><sub>Code. Build. Automate. Impact.</sub></p>
+
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,50:087A45,100:061B13&height=120&section=footer" width="100%" alt="Emerald footer"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,50:087A45,100:061B13&height=120&section=footer" width="100%" alt="Emerald Green Gradient Footer Banner"/>
+
 </div>
