@@ -1,5 +1,5 @@
 <!-- ================================================= -->
-<!-- GOKULNATH D. | GITHUB PROFILE README              -->
+<!-- GOKULNATH D. | INTERACTIVE GITHUB PROFILE README  -->
 <!-- Emerald Green Developer Portfolio                 -->
 <!-- ================================================= -->
 
@@ -30,6 +30,18 @@
   <a href="mailto:gokulnath.ad.1827@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-087A45?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — gokulnath.ad.1827@gmail.com"/>
   </a>
+</p>
+
+<p>
+  <strong>Quick Jump:</strong>
+  <a href="#-about-me"><code>About</code></a> ·
+  <a href="#-technical-skills"><code>Skills</code></a> ·
+  <a href="#-featured-projects"><code>Projects</code></a> ·
+  <a href="#-github-analytics"><code>Analytics</code></a> ·
+  <a href="#-coding-profiles"><code>Coding Profiles</code></a> ·
+  <a href="#-achievements--leadership"><code>Achievements</code></a> ·
+  <a href="#-current-mission"><code>Mission</code></a> ·
+  <a href="#-lets-connect"><code>Connect</code></a>
 </p>
 
 </div>
@@ -76,12 +88,17 @@ class Gokulnath:
 me = Gokulnath()
 ```
 
-- 🎓 Third-year **B.Tech Artificial Intelligence and Data Science** student at **Karpagam College of Engineering**.
-- 💻 Developing full-stack and AI-powered applications.
-- 🤖 Exploring Machine Learning, LLMs, and intelligent automation.
-- 🧪 Interested in Quality Assurance and Test Automation.
-- 🏆 Treasurer – **IEEE KCE Student Branch CIS Society**.
-- 🔬 Interested in research, innovation, and real-world problem solving.
+<details open>
+  <summary><strong>✨ Interactive Profile Highlights (click to toggle)</strong></summary>
+  <ul>
+    <li>🎓 Third-year <strong>B.Tech Artificial Intelligence and Data Science</strong> student at <strong>Karpagam College of Engineering</strong>.</li>
+    <li>💻 Developing full-stack and AI-powered applications.</li>
+    <li>🤖 Exploring Machine Learning, LLMs, and intelligent automation.</li>
+    <li>🧪 Interested in Quality Assurance and Test Automation.</li>
+    <li>🏆 Treasurer – <strong>IEEE KCE Student Branch CIS Society</strong>.</li>
+    <li>🔬 Interested in research, innovation, and real-world problem solving.</li>
+  </ul>
+</details>
 
 ---
 
@@ -152,6 +169,36 @@ me = Gokulnath()
   </tbody>
 </table>
 
+<details>
+  <summary><strong>🧭 Stack Breakdown by Domain (click to expand)</strong></summary>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Domain</th>
+        <th align="left">Primary Stack</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Full-Stack Web</strong></td>
+        <td><code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Java</code> · <code>Spring Boot</code> · <code>Node.js</code> · <code>FastAPI</code></td>
+      </tr>
+      <tr>
+        <td><strong>AI &amp; Machine Learning</strong></td>
+        <td><code>Python</code> · <code>Scikit-learn</code> · <code>Ollama</code> · <code>FastAPI</code></td>
+      </tr>
+      <tr>
+        <td><strong>Data &amp; Mobile</strong></td>
+        <td><code>MySQL</code> · <code>MongoDB</code> · <code>Capacitor</code></td>
+      </tr>
+      <tr>
+        <td><strong>DevOps &amp; Automation</strong></td>
+        <td><code>Git</code> · <code>GitHub</code> · <code>Docker</code> · <code>Maven</code> · <code>Postman</code> · <code>n8n</code> · <code>VS Code</code></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
 ---
 
 ## 🚀 Featured Projects
@@ -166,14 +213,16 @@ me = Gokulnath()
         <img src="https://img.shields.io/badge/ML-Random%20Forest-087A45?style=flat-square" alt="Machine Learning Random Forest"/>
       </div>
       <p>An AI-powered platform that predicts student dropout risk using 16 academic and behavioural features.</p>
-      <p><strong>Key Features</strong></p>
-      <ul>
-        <li>Student dropout risk prediction.</li>
-        <li>Low, Medium and High risk classification.</li>
-        <li>Random Forest prediction model.</li>
-        <li>AI-generated explanations.</li>
-        <li>Career and course recommendations.</li>
-      </ul>
+      <details open>
+        <summary><strong>📋 Key Features (click to toggle)</strong></summary>
+        <ul>
+          <li>Student dropout risk prediction.</li>
+          <li>Low, Medium and High risk classification.</li>
+          <li>Random Forest prediction model.</li>
+          <li>AI-generated explanations.</li>
+          <li>Career and course recommendations.</li>
+        </ul>
+      </details>
       <p><strong>Technology</strong></p>
       <p>
         <code>React.js</code> <code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>FastAPI</code> <code>Scikit-learn</code> <code>MySQL</code> <code>MongoDB</code> <code>Docker</code>
@@ -187,15 +236,17 @@ me = Gokulnath()
         <img src="https://img.shields.io/badge/Platform-Android-087A45?style=flat-square" alt="Android Platform"/>
       </div>
       <p>A health companion application for managing personal medical records and daily health tracking.</p>
-      <p><strong>Key Features</strong></p>
-      <ul>
-        <li>User registration and login.</li>
-        <li>Vital tracking.</li>
-        <li>Medicine management.</li>
-        <li>Symptom recording.</li>
-        <li>Health report management.</li>
-        <li>Android application support.</li>
-      </ul>
+      <details open>
+        <summary><strong>📋 Key Features (click to toggle)</strong></summary>
+        <ul>
+          <li>User registration and login.</li>
+          <li>Vital tracking.</li>
+          <li>Medicine management.</li>
+          <li>Symptom recording.</li>
+          <li>Health report management.</li>
+          <li>Android application support.</li>
+        </ul>
+      </details>
       <p><strong>Technology</strong></p>
       <p>
         <code>React.js</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>MySQL</code> <code>Capacitor</code>
@@ -224,17 +275,19 @@ me = Gokulnath()
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/gokulnathad-1827">
-    <img width="85%" src="https://streak-stats.demolab.com?user=gokulnathad-1827&background=0D1117&border=087A45&stroke=087A45&ring=00C853&fire=00C853&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C853&sideLabels=FFFFFF&dates=8B949E" alt="Gokulnath D. GitHub Contribution Streak"/>
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/gokulnathad-1827">
-    <img width="100%" src="https://github-readme-activity-graph-sigma.vercel.app/graph?username=gokulnathad-1827&bg_color=0D1117&color=FFFFFF&line=00C853&point=FFFFFF&area=true&area_color=087A45&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Gokulnath D. GitHub Contribution Activity Graph"/>
-  </a>
-</p>
+<details open>
+  <summary><strong>🔥 Contribution Streak &amp; Activity Graph (click to toggle)</strong></summary>
+  <p>
+    <a href="https://github.com/gokulnathad-1827">
+      <img width="85%" src="https://streak-stats.demolab.com?user=gokulnathad-1827&background=0D1117&border=087A45&stroke=087A45&ring=00C853&fire=00C853&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00C853&sideLabels=FFFFFF&dates=8B949E" alt="Gokulnath D. GitHub Contribution Streak"/>
+    </a>
+  </p>
+  <p>
+    <a href="https://github.com/gokulnathad-1827">
+      <img width="100%" src="https://github-readme-activity-graph-sigma.vercel.app/graph?username=gokulnathad-1827&bg_color=0D1117&color=FFFFFF&line=00C853&point=FFFFFF&area=true&area_color=087A45&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Gokulnath D. GitHub Contribution Activity Graph"/>
+    </a>
+  </p>
+</details>
 
 </div>
 
@@ -337,6 +390,40 @@ me = Gokulnath()
   <a href="https://www.facebook.com/profile.php?id=100091428470236">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
+</p>
+
+<details>
+  <summary><strong>📬 Direct Contact Directory (click to expand)</strong></summary>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Channel</th>
+        <th align="left">Link</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Email</strong></td>
+        <td><a href="mailto:gokulnath.ad.1827@gmail.com">gokulnath.ad.1827@gmail.com</a></td>
+      </tr>
+      <tr>
+        <td><strong>Portfolio</strong></td>
+        <td><a href="https://gokulnathad.vercel.app/">https://gokulnathad.vercel.app/</a></td>
+      </tr>
+      <tr>
+        <td><strong>LinkedIn</strong></td>
+        <td><a href="https://www.linkedin.com/in/gokulnathad1827/">linkedin.com/in/gokulnathad1827</a></td>
+      </tr>
+      <tr>
+        <td><strong>GitHub</strong></td>
+        <td><a href="https://github.com/gokulnathad-1827">github.com/gokulnathad-1827</a></td>
+      </tr>
+    </tbody>
+  </table>
+</details>
+
+<p>
+  <a href="#top">⬆️ Back to Top</a>
 </p>
 
 <h3>⭐ Thanks for visiting my profile!</h3>
