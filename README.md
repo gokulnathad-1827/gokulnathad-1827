@@ -6,12 +6,11 @@
 <div align="center">
 
 <a href="https://github.com/gokulnathad-1827">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B13,50:087A45,100:00C853&height=210&section=header&text=GOKULNATH%20D.&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60" width="100%" alt="Gokulnath D. — AI &amp; Data Science | Full-Stack Developer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061B13,50:087A45,100:00C853&height=210&section=header&text=GOKULNATH%20D.&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=60" width="100%" alt="Gokulnath D — AI &amp; Data Science | Full-Stack Developer"/>
 </a>
 
 <p>
   <img src="https://img.shields.io/badge/GD-ENGINEERING%20MINDSET-00C853?style=for-the-badge&labelColor=061B13" alt="GD Engineering Mindset"/>
-  <img src="https://komarev.com/ghpvc/?username=gokulnathad-1827&label=PROFILE%20VISITORS&color=087A45&style=for-the-badge" alt="GitHub Profile Visitors Counter"/>
 </p>
 
 <p>
@@ -50,7 +49,7 @@
 
 ## 🟢 About Me
 
-I am **Gokulnath D.**, a **B.Tech Artificial Intelligence and Data Science** student at **Karpagam College of Engineering**, an **AI & Data Science Student**, **Full-Stack Developer**, and **IEEE Student Member** focused on building intelligent, automated, and scalable software solutions.
+I am **Gokulnath D**, a **B.Tech Artificial Intelligence and Data Science** student at **Karpagam College of Engineering**, an **AI & Data Science Student**, **Full-Stack Developer**, and **IEEE Student Member** focused on building intelligent, automated, and scalable software solutions.
 
 ```python
 class Gokulnath:
